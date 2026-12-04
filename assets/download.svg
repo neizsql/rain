@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="84" viewBox="0 0 470 84" role="img" aria-label="Télécharger Rain pour Windows">
+<defs>
+  <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4b80ff"/><stop offset="1" stop-color="#2356e8"/></linearGradient>
+  <linearGradient id="hl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <filter id="g" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="9"/></filter>
+  <clipPath id="c"><rect x="14" y="10" width="442" height="60" rx="30"/></clipPath>
+  <style>.s{animation:s 3.6s ease-in-out infinite}@keyframes s{0%,55%{transform:translateX(-160px)}100%{transform:translateX(470px)}}@media (prefers-reduced-motion:reduce){.s{animation:none;opacity:0}}</style>
+</defs>
+<rect x="34" y="26" width="402" height="44" rx="22" fill="#2f6bff" opacity=".55" filter="url(#g)"/>
+<rect x="14" y="10" width="442" height="60" rx="30" fill="url(#b)"/>
+<g clip-path="url(#c)"><rect x="14" y="10" width="442" height="60" fill="url(#hl)"/><rect class="s" x="0" y="10" width="140" height="60" fill="url(#sh)"/></g>
+<rect x="14.5" y="10.5" width="441" height="59" rx="29.5" fill="none" stroke="#fff" stroke-opacity=".25"/>
+<g transform="translate(52 28)" fill="#fff"><rect width="11" height="11" rx="1.5"/><rect x="13" width="11" height="11" rx="1.5"/><rect y="13" width="11" height="11" rx="1.5"/><rect x="13" y="13" width="11" height="11" rx="1.5"/></g>
+<text x="92" y="47" font-family="'Segoe UI Variable Display','Segoe UI',Inter,-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#fff">Télécharger pour Windows</text>
+<g transform="translate(408 40)" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -9v16M-6 1l6 6 6-6"/></g>
+</svg>
