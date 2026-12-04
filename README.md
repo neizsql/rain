@@ -61,5 +61,5 @@ Pour vérifier tout de suite : **Réglages → À propos → Mises à jour**.
 
 <p align="center">
   <img src="assets/icon.png" width="40" alt="Rain"><br>
-  <sub>Fait avec soin par <a href="https://github.com/neizsql">NeiZ</a></sub>
+  <sub>By <a href="https://github.com/neizsql">NeiZ</a> & Walt & Interne</sub>
 </p>
