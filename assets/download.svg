@@ -1,17 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="470" height="84" viewBox="0 0 470 84" role="img" aria-label="Télécharger Rain pour Windows">
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="92" viewBox="0 0 520 92" role="img" aria-label="Télécharger pour Windows">
 <defs>
-  <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4b80ff"/><stop offset="1" stop-color="#2356e8"/></linearGradient>
-  <linearGradient id="hl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
-  <linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-  <filter id="g" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="9"/></filter>
-  <clipPath id="c"><rect x="14" y="10" width="442" height="60" rx="30"/></clipPath>
-  <style>.s{animation:s 3.6s ease-in-out infinite}@keyframes s{0%,55%{transform:translateX(-160px)}100%{transform:translateX(470px)}}@media (prefers-reduced-motion:reduce){.s{animation:none;opacity:0}}</style>
+  <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5a8cff"/><stop offset="1" stop-color="#2356e8"/></linearGradient>
+  <linearGradient id="hl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".32"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <filter id="g" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="10"/></filter>
+  <clipPath id="c"><rect x="47" y="14" width="426" height="62" rx="31"/></clipPath>
+  <style>
+    @keyframes s{0%,60%{transform:translateX(-200px) skewX(-13deg)}100%{transform:translateX(686px) skewX(-13deg)}}
+    .s{animation:s 3.8s ease-in-out infinite}
+    @keyframes a{0%,100%{transform:translateY(-2px)}50%{transform:translateY(3px)}}
+    .a{animation:a 1.6s ease-in-out infinite}
+    @keyframes p{0%,100%{opacity:.45}50%{opacity:.8}}
+    .p{animation:p 3.2s ease-in-out infinite}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
 </defs>
-<rect x="34" y="26" width="402" height="44" rx="22" fill="#2f6bff" opacity=".55" filter="url(#g)"/>
-<rect x="14" y="10" width="442" height="60" rx="30" fill="url(#b)"/>
-<g clip-path="url(#c)"><rect x="14" y="10" width="442" height="60" fill="url(#hl)"/><rect class="s" x="0" y="10" width="140" height="60" fill="url(#sh)"/></g>
-<rect x="14.5" y="10.5" width="441" height="59" rx="29.5" fill="none" stroke="#fff" stroke-opacity=".25"/>
-<g transform="translate(52 28)" fill="#fff"><rect width="11" height="11" rx="1.5"/><rect x="13" width="11" height="11" rx="1.5"/><rect y="13" width="11" height="11" rx="1.5"/><rect x="13" y="13" width="11" height="11" rx="1.5"/></g>
-<text x="92" y="47" font-family="'Segoe UI Variable Display','Segoe UI',Inter,-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#fff">Télécharger pour Windows</text>
-<g transform="translate(408 40)" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -9v16M-6 1l6 6 6-6"/></g>
+<rect x="71" y="32" width="378" height="54" rx="27" fill="#2f6bff" filter="url(#g)" class="p"/>
+<rect x="47" y="14" width="426" height="62" rx="31" fill="url(#b)"/>
+<g clip-path="url(#c)"><rect x="47" y="14" width="426" height="62" fill="url(#hl)"/><rect class="s" x="47" y="14" width="120" height="62" fill="url(#sh)"/></g>
+<rect x="47.5" y="14.5" width="425" height="61" rx="30.5" fill="none" stroke="#fff" stroke-opacity=".28"/>
+<g transform="translate(81 33)" fill="#fff"><path d="M0 2.6 9.4 1.3v9.1H0z M10.6 1.1 23.4-.7v11.1H10.6z M0 11.6h9.4v9.1L0 19.4z M10.6 11.6h12.8v11.1l-12.8-1.8z"/></g>
+<text x="121" y="53" font-family="'Segoe UI Variable Display','Segoe UI',-apple-system,BlinkMacSystemFont,Inter,'Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="700" fill="#fff">Télécharger pour Windows</text>
+<g transform="translate(435 45)"><g class="a" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -10v15M-6.5 -1.5 0 5l6.5-6.5M-8 11h16"/></g></g>
 </svg>

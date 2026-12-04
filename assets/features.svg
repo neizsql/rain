@@ -1,71 +1,104 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="541" viewBox="0 0 1280 541" role="img" aria-label="Fonctionnalités de Rain" font-family="'Segoe UI Variable Display','Segoe UI',Inter,-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="710" viewBox="0 0 1280 710" role="img" aria-label="Tu pourrais aimer · Daily Mix · Pages artistes · Qualité maximale · Ta bibliothèque · Paroles synchronisées · Le son en main · Scène plein écran · Quatre thèmes · Présence Discord · Mises à jour auto · Trois langues">
 <defs>
-  <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12151c"/><stop offset="1" stop-color="#0b0d12"/></linearGradient>
-  <linearGradient id="cedge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".14"/><stop offset="1" stop-color="#ffffff" stop-opacity=".04"/></linearGradient>
-  <style>.c{animation:in .9s cubic-bezier(.16,1,.3,1) both}@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}@media (prefers-reduced-motion:reduce){.c{animation:none}}</style>
+  <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#151a26"/><stop offset="1" stop-color="#0d1017"/></linearGradient>
+  <linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8fb3ff" stop-opacity="0"/><stop offset=".5" stop-color="#8fb3ff" stop-opacity=".07"/><stop offset="1" stop-color="#8fb3ff" stop-opacity="0"/></linearGradient>
+  <clipPath id="cards"><rect x="0" y="0" width="414.67" height="164" rx="18"/><rect x="432.67" y="0" width="414.67" height="164" rx="18"/><rect x="865.33" y="0" width="414.67" height="164" rx="18"/><rect x="0" y="182" width="414.67" height="164" rx="18"/><rect x="432.67" y="182" width="414.67" height="164" rx="18"/><rect x="865.33" y="182" width="414.67" height="164" rx="18"/><rect x="0" y="364" width="414.67" height="164" rx="18"/><rect x="432.67" y="364" width="414.67" height="164" rx="18"/><rect x="865.33" y="364" width="414.67" height="164" rx="18"/><rect x="0" y="546" width="414.67" height="164" rx="18"/><rect x="432.67" y="546" width="414.67" height="164" rx="18"/><rect x="865.33" y="546" width="414.67" height="164" rx="18"/></clipPath>
+  <style>.ico{fill:none;stroke:#9dbcff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.ico .f{fill:#9dbcff;stroke:none}.ico .fr{fill:#9dbcff;stroke:#9dbcff;stroke-width:1.2}
+    text{font-family:'Segoe UI Variable Display','Segoe UI',-apple-system,BlinkMacSystemFont,Inter,'Helvetica Neue',Arial,sans-serif}
+    @keyframes rise{from{opacity:0;transform:translateY(14px)}}
+    .card{animation:rise .9s cubic-bezier(.16,1,.3,1) backwards}
+    @keyframes glow{0%,100%{opacity:.85}50%{opacity:1;filter:drop-shadow(0 0 5px #5d8fff)}}
+    .ic{animation:glow 4.2s ease-in-out infinite}
+    @keyframes nb{0%,100%{fill-opacity:.16}50%{fill-opacity:.34}}
+    .nb{animation:nb 2.6s ease-in-out infinite}
+    @keyframes sweep{0%,55%{transform:translateX(-500px) skewX(-13deg)}100%{transform:translateX(1580px) skewX(-13deg)}}
+    .sweep{animation:sweep 8s ease-in-out 1s infinite}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
 </defs>
-<g class="c" style="animation-delay:0.00s">
-  <rect x="1" y="1" width="405" height="168" rx="22" fill="url(#card)" stroke="url(#cedge)"/>
-  <rect x="27" y="27" width="48" height="48" rx="14" fill="#2f6bff" fill-opacity=".14" stroke="#8fb3ff" stroke-opacity=".22"/>
-  <path transform="translate(39 39)" d="M3 12h2M7 8v8M11 5v14M15 9v6M19 7v10M21 12h0" fill="none" stroke="#a9c3ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="93" y="59" font-size="21" font-weight="700" fill="#eef1f6">Qualité maximale</text>
-  <text x="27" y="113" font-size="16" fill="#9aa1ad">MP3, FLAC, ALAC, OGG, Opus, WAV,</text>
-  <text x="27" y="137" font-size="16" fill="#9aa1ad">AIFF · détection Lossless / Hi-Res.</text>
-</g><g class="c" style="animation-delay:0.07s">
-  <rect x="423.5" y="1" width="405" height="168" rx="22" fill="url(#card)" stroke="url(#cedge)"/>
-  <rect x="449.5" y="27" width="48" height="48" rx="14" fill="#2f6bff" fill-opacity=".14" stroke="#8fb3ff" stroke-opacity=".22"/>
-  <path transform="translate(461.5 39)" d="M4 4v16M8 4v16M12 5l4 15M17 6l3 13" fill="none" stroke="#a9c3ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="515.5" y="59" font-size="21" font-weight="700" fill="#eef1f6">Ta bibliothèque</text>
-  <text x="449.5" y="113" font-size="16" fill="#9aa1ad">Albums, artistes, playlists, likes.</text>
-  <text x="449.5" y="137" font-size="16" fill="#9aa1ad">Dépose un dossier, Rain fait le reste.</text>
-</g><g class="c" style="animation-delay:0.14s">
-  <rect x="846" y="1" width="405" height="168" rx="22" fill="url(#card)" stroke="url(#cedge)"/>
-  <rect x="872" y="27" width="48" height="48" rx="14" fill="#2f6bff" fill-opacity=".14" stroke="#8fb3ff" stroke-opacity=".22"/>
-  <path transform="translate(884 39)" d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM6 11a6 6 0 0 0 12 0M12 17v4" fill="none" stroke="#a9c3ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="938" y="59" font-size="21" font-weight="700" fill="#eef1f6">Paroles synchronisées</text>
-  <text x="872" y="113" font-size="16" fill="#9aa1ad">Défilement fluide, en panneau ou</text>
-  <text x="872" y="137" font-size="16" fill="#9aa1ad">en plein écran, décalage réglable.</text>
-</g><g class="c" style="animation-delay:0.21s">
-  <rect x="1" y="186.5" width="405" height="168" rx="22" fill="url(#card)" stroke="url(#cedge)"/>
-  <rect x="27" y="212.5" width="48" height="48" rx="14" fill="#2f6bff" fill-opacity=".14" stroke="#8fb3ff" stroke-opacity=".22"/>
-  <path transform="translate(39 224.5)" d="M6 4v6M6 14v6M12 4v2M12 10v10M18 4v10M18 18v2M3 12h6M9 8h6M15 16h6" fill="none" stroke="#a9c3ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="93" y="244.5" font-size="21" font-weight="700" fill="#eef1f6">Le son en main</text>
-  <text x="27" y="298.5" font-size="16" fill="#9aa1ad">Égaliseur 10 bandes, basses, fondu</text>
-  <text x="27" y="322.5" font-size="16" fill="#9aa1ad">enchaîné et limiteur propre.</text>
-</g><g class="c" style="animation-delay:0.28s">
-  <rect x="423.5" y="186.5" width="405" height="168" rx="22" fill="url(#card)" stroke="url(#cedge)"/>
-  <rect x="449.5" y="212.5" width="48" height="48" rx="14" fill="#2f6bff" fill-opacity=".14" stroke="#8fb3ff" stroke-opacity=".22"/>
-  <path transform="translate(461.5 224.5)" d="M8 3l-3 7M14 3l-3 7M20 3l-3 7M8 13l-3 7M14 13l-3 7M20 13l-3 7" fill="none" stroke="#a9c3ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="515.5" y="244.5" font-size="21" font-weight="700" fill="#eef1f6">Scène plein écran</text>
-  <text x="449.5" y="298.5" font-size="16" fill="#9aa1ad">Pochette en 3D, couleurs de l’album,</text>
-  <text x="449.5" y="322.5" font-size="16" fill="#9aa1ad">pluie, aura, particules, barres.</text>
-</g><g class="c" style="animation-delay:0.35s">
-  <rect x="846" y="186.5" width="405" height="168" rx="22" fill="url(#card)" stroke="url(#cedge)"/>
-  <rect x="872" y="212.5" width="48" height="48" rx="14" fill="#2f6bff" fill-opacity=".14" stroke="#8fb3ff" stroke-opacity=".22"/>
-  <path transform="translate(884 224.5)" d="M12 3a9 9 0 1 0 0 18c1.2 0 1.8-.9 1.8-1.8 0-1.4-1.3-1.7-1.3-3 0-1 .8-1.7 1.8-1.7H17a4 4 0 0 0 4-4C21 6.4 17 3 12 3zM7.5 11h0M10 7h0M15 7h0" fill="none" stroke="#a9c3ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="938" y="244.5" font-size="21" font-weight="700" fill="#eef1f6">Quatre thèmes</text>
-  <text x="872" y="298.5" font-size="16" fill="#9aa1ad">Béton, Nuit, Brume, Papier</text>
-  <text x="872" y="322.5" font-size="16" fill="#9aa1ad">et ton propre fond d’écran.</text>
-</g><g class="c" style="animation-delay:0.42s">
-  <rect x="1" y="372" width="405" height="168" rx="22" fill="url(#card)" stroke="url(#cedge)"/>
-  <rect x="27" y="398" width="48" height="48" rx="14" fill="#2f6bff" fill-opacity=".14" stroke="#8fb3ff" stroke-opacity=".22"/>
-  <path transform="translate(39 410)" d="M4 5h16v11H9l-5 4z M9 10h0M12 10h0M15 10h0" fill="none" stroke="#a9c3ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="93" y="430" font-size="21" font-weight="700" fill="#eef1f6">Présence Discord</text>
-  <text x="27" y="484" font-size="16" fill="#9aa1ad">Tes amis voient ce que tu écoutes,</text>
-  <text x="27" y="508" font-size="16" fill="#9aa1ad">avec la pochette.</text>
-</g><g class="c" style="animation-delay:0.49s">
-  <rect x="423.5" y="372" width="405" height="168" rx="22" fill="url(#card)" stroke="url(#cedge)"/>
-  <rect x="449.5" y="398" width="48" height="48" rx="14" fill="#2f6bff" fill-opacity=".14" stroke="#8fb3ff" stroke-opacity=".22"/>
-  <path transform="translate(461.5 410)" d="M20 11a8 8 0 0 0-14.5-4.5L4 8M4 4v4h4M4 13a8 8 0 0 0 14.5 4.5L20 16M20 20v-4h-4" fill="none" stroke="#a9c3ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="515.5" y="430" font-size="21" font-weight="700" fill="#eef1f6">Mises à jour auto</text>
-  <text x="449.5" y="484" font-size="16" fill="#9aa1ad">Installé une fois, Rain se tient</text>
-  <text x="449.5" y="508" font-size="16" fill="#9aa1ad">à jour tout seul.</text>
-</g><g class="c" style="animation-delay:0.56s">
-  <rect x="846" y="372" width="405" height="168" rx="22" fill="url(#card)" stroke="url(#cedge)"/>
-  <rect x="872" y="398" width="48" height="48" rx="14" fill="#2f6bff" fill-opacity=".14" stroke="#8fb3ff" stroke-opacity=".22"/>
-  <path transform="translate(884 410)" d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18zM3 12h18M12 3c2.5 2.7 3.5 5.7 3.5 9s-1 6.3-3.5 9c-2.5-2.7-3.5-5.7-3.5-9s1-6.3 3.5-9z" fill="none" stroke="#a9c3ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="938" y="430" font-size="21" font-weight="700" fill="#eef1f6">Trois langues</text>
-  <text x="872" y="484" font-size="16" fill="#9aa1ad">Français, anglais et russe,</text>
-  <text x="872" y="508" font-size="16" fill="#9aa1ad">choisi au premier lancement.</text>
+<g class="card" style="animation-delay:0.05s">
+  <rect x="0.5" y="0.5" width="413.67" height="163" rx="18" fill="url(#card)" stroke="#fff" stroke-opacity=".075"/>
+  <rect x="24" y="22" width="44" height="44" rx="13" fill="#2f6bff" fill-opacity=".14" stroke="#8fb3ff" stroke-opacity=".18"/>
+  <g class="ic" style="animation-delay:0s"><svg class="ico" x="34" y="32" width="24" height="24" viewBox="0 0 24 24"><path class="fr" d="M10.5 6Q11.7 12.3 18 13.5Q11.7 14.7 10.5 21Q9.3 14.7 3 13.5Q9.3 12.3 10.5 6Z"/><path class="fr" d="M18.4 2.7Q18.9 5.1 21.3 5.6Q18.9 6.1 18.4 8.5Q17.9 6.1 15.5 5.6Q17.9 5.1 18.4 2.7Z"/></svg></g>
+  <text x="82" y="50" font-size="19" font-weight="650" fill="#eef1f6">Tu pourrais aimer</text><g transform="translate(250.38 33)"><rect width="70" height="22" rx="11" fill="#2f6bff" fill-opacity=".22" stroke="#5d8fff" stroke-opacity=".55" class="nb"/><text x="35" y="15.5" text-anchor="middle" font-size="11.5" font-weight="700" letter-spacing=".6" fill="#b8ceff">NOUVEAU</text></g>
+  <text x="24" y="104" font-size="15.5" fill="#8e95a3">Des titres choisis d’après tes écoutes,</text><text x="24" y="128" font-size="15.5" fill="#8e95a3">renouvelés chaque jour.</text>
 </g>
+<g class="card" style="animation-delay:0.11s">
+  <rect x="433.17" y="0.5" width="413.67" height="163" rx="18" fill="url(#card)" stroke="#fff" stroke-opacity=".075"/>
+  <rect x="456.67" y="22" width="44" height="44" rx="13" fill="#2f6bff" fill-opacity=".14" stroke="#8fb3ff" stroke-opacity=".18"/>
+  <g class="ic" style="animation-delay:0.35s"><svg class="ico" x="466.67" y="32" width="24" height="24" viewBox="0 0 24 24"><path class="f" fill-rule="evenodd" d="M2.7 12a9.3 9.3 0 1 0 18.6 0a9.3 9.3 0 1 0 -18.6 0ZM9.7 12a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0ZM5.38 9.59A7.05 7.05 0 0 1 9.59 5.38A0.75 0.75 0 0 1 10.1 6.78A5.55 5.55 0 0 0 6.78 10.1A0.75 0.75 0 0 1 5.38 9.59ZM18.39 14.98A7.05 7.05 0 0 1 16.04 17.78A0.75 0.75 0 0 1 15.18 16.55A5.55 5.55 0 0 0 17.03 14.35A0.75 0.75 0 0 1 18.39 14.98Z"/></svg></g>
+  <text x="514.67" y="50" font-size="19" font-weight="650" fill="#eef1f6">Daily Mix</text><g transform="translate(609.49 33)"><rect width="70" height="22" rx="11" fill="#2f6bff" fill-opacity=".22" stroke="#5d8fff" stroke-opacity=".55" class="nb"/><text x="35" y="15.5" text-anchor="middle" font-size="11.5" font-weight="700" letter-spacing=".6" fill="#b8ceff">NOUVEAU</text></g>
+  <text x="456.67" y="104" font-size="15.5" fill="#8e95a3">Tes styles réunis en mix, avec des</text><text x="456.67" y="128" font-size="15.5" fill="#8e95a3">découvertes de la même vibe.</text>
+</g>
+<g class="card" style="animation-delay:0.17s">
+  <rect x="865.83" y="0.5" width="413.67" height="163" rx="18" fill="url(#card)" stroke="#fff" stroke-opacity=".075"/>
+  <rect x="889.33" y="22" width="44" height="44" rx="13" fill="#2f6bff" fill-opacity=".14" stroke="#8fb3ff" stroke-opacity=".18"/>
+  <g class="ic" style="animation-delay:0.7s"><svg class="ico" x="899.33" y="32" width="24" height="24" viewBox="0 0 24 24"><path class="f" d="M7.7 7.9a4.3 4.3 0 1 0 8.6 0a4.3 4.3 0 1 0 -8.6 0Z"/><path class="f" d="M3.8 19.5c0-3.5 3.7-6 8.2-6s8.2 2.5 8.2 6c0 .83-.67 1.5-1.5 1.5H5.3c-.83 0-1.5-.67-1.5-1.5z"/></svg></g>
+  <text x="947.33" y="50" font-size="19" font-weight="650" fill="#eef1f6">Pages artistes</text><g transform="translate(1082.52 33)"><rect width="70" height="22" rx="11" fill="#2f6bff" fill-opacity=".22" stroke="#5d8fff" stroke-opacity=".55" class="nb"/><text x="35" y="15.5" text-anchor="middle" font-size="11.5" font-weight="700" letter-spacing=".6" fill="#b8ceff">NOUVEAU</text></g>
+  <text x="889.33" y="104" font-size="15.5" fill="#8e95a3">Titres populaires, discographie et</text><text x="889.33" y="128" font-size="15.5" fill="#8e95a3">artistes proches, à un clic partout.</text>
+</g>
+<g class="card" style="animation-delay:0.23s">
+  <rect x="0.5" y="182.5" width="413.67" height="163" rx="18" fill="url(#card)" stroke="#fff" stroke-opacity=".075"/>
+  <rect x="24" y="204" width="44" height="44" rx="13" fill="#2f6bff" fill-opacity=".14" stroke="#8fb3ff" stroke-opacity=".18"/>
+  <g class="ic" style="animation-delay:1.05s"><svg class="ico" x="34" y="214" width="24" height="24" viewBox="0 0 24 24"><path class="f" d="M3.74 9.72L2.82 13.72A1.25 1.25 0 0 0 5.26 14.28L6.18 10.28A1.25 1.25 0 0 0 3.74 9.72Z"/><path class="f" d="M8.07 7.22L5.99 16.22A1.25 1.25 0 0 0 8.43 16.78L10.51 7.78A1.25 1.25 0 0 0 8.07 7.22Z"/><path class="f" d="M12.51 4.22L9.05 19.22A1.25 1.25 0 0 0 11.49 19.78L14.95 4.78A1.25 1.25 0 0 0 12.51 4.22Z"/><path class="f" d="M15.69 6.72L13.38 16.72A1.25 1.25 0 0 0 15.81 17.28L18.12 7.28A1.25 1.25 0 0 0 15.69 6.72Z"/><path class="f" d="M18.86 9.22L17.7 14.22A1.25 1.25 0 0 0 20.14 14.78L21.3 9.78A1.25 1.25 0 0 0 18.86 9.22Z"/></svg></g>
+  <text x="82" y="232" font-size="19" font-weight="650" fill="#eef1f6">Qualité maximale</text>
+  <text x="24" y="286" font-size="15.5" fill="#8e95a3">MP3, FLAC, ALAC, OGG, Opus, WAV,</text><text x="24" y="310" font-size="15.5" fill="#8e95a3">AIFF · détection Lossless / Hi-Res.</text>
+</g>
+<g class="card" style="animation-delay:0.29s">
+  <rect x="433.17" y="182.5" width="413.67" height="163" rx="18" fill="url(#card)" stroke="#fff" stroke-opacity=".075"/>
+  <rect x="456.67" y="204" width="44" height="44" rx="13" fill="#2f6bff" fill-opacity=".14" stroke="#8fb3ff" stroke-opacity=".18"/>
+  <g class="ic" style="animation-delay:1.4s"><svg class="ico" x="466.67" y="214" width="24" height="24" viewBox="0 0 24 24"><path class="f" d="M6.37 4.97L3.32 18.17A1.9 1.9 0 0 0 7.03 19.03L10.08 5.83A1.9 1.9 0 0 0 6.37 4.97Z"/><path class="f" d="M12.7 3.5h0a1.9 1.9 0 0 1 1.9 1.9v13.2a1.9 1.9 0 0 1 -1.9 1.9h0a1.9 1.9 0 0 1 -1.9 -1.9v-13.2a1.9 1.9 0 0 1 1.9 -1.9Z"/><path class="f" d="M18.1 3.5h0a1.9 1.9 0 0 1 1.9 1.9v13.2a1.9 1.9 0 0 1 -1.9 1.9h0a1.9 1.9 0 0 1 -1.9 -1.9v-13.2a1.9 1.9 0 0 1 1.9 -1.9Z"/></svg></g>
+  <text x="514.67" y="232" font-size="19" font-weight="650" fill="#eef1f6">Ta bibliothèque</text>
+  <text x="456.67" y="286" font-size="15.5" fill="#8e95a3">Albums, artistes, playlists, likes.</text><text x="456.67" y="310" font-size="15.5" fill="#8e95a3">Dépose un dossier, Rain fait le reste.</text>
+</g>
+<g class="card" style="animation-delay:0.35s">
+  <rect x="865.83" y="182.5" width="413.67" height="163" rx="18" fill="url(#card)" stroke="#fff" stroke-opacity=".075"/>
+  <rect x="889.33" y="204" width="44" height="44" rx="13" fill="#2f6bff" fill-opacity=".14" stroke="#8fb3ff" stroke-opacity=".18"/>
+  <g class="ic" style="animation-delay:1.75s"><svg class="ico" x="899.33" y="214" width="24" height="24" viewBox="0 0 24 24"><path class="f" fill-rule="evenodd" d="M12 2.6h0a3.6 3.6 0 0 1 3.6 3.6v5a3.6 3.6 0 0 1 -3.6 3.6h0a3.6 3.6 0 0 1 -3.6 -3.6v-5a3.6 3.6 0 0 1 3.6 -3.6ZM10.63 5.56L9.76 9.36A0.62 0.62 0 0 0 10.97 9.64L11.84 5.84A0.62 0.62 0 0 0 10.63 5.56ZM13.03 5.56L12.16 9.36A0.62 0.62 0 0 0 13.37 9.64L14.24 5.84A0.62 0.62 0 0 0 13.03 5.56Z"/><path d="M5.4 11.4a6.6 6.6 0 0 0 13.2 0M12 18v3"/></svg></g>
+  <text x="947.33" y="232" font-size="19" font-weight="650" fill="#eef1f6">Paroles synchronisées</text>
+  <text x="889.33" y="286" font-size="15.5" fill="#8e95a3">Défilement fluide, en panneau ou</text><text x="889.33" y="310" font-size="15.5" fill="#8e95a3">en plein écran, décalage réglable.</text>
+</g>
+<g class="card" style="animation-delay:0.41s">
+  <rect x="0.5" y="364.5" width="413.67" height="163" rx="18" fill="url(#card)" stroke="#fff" stroke-opacity=".075"/>
+  <rect x="24" y="386" width="44" height="44" rx="13" fill="#2f6bff" fill-opacity=".14" stroke="#8fb3ff" stroke-opacity=".18"/>
+  <g class="ic" style="animation-delay:2.1s"><svg class="ico" x="34" y="396" width="24" height="24" viewBox="0 0 24 24"><path class="f" d="M6.78 4.18L3.27 19.38A1 1 0 0 0 5.22 19.82L8.73 4.62A1 1 0 0 0 6.78 4.18Z"/><path class="f" d="M12.78 4.18L9.27 19.38A1 1 0 0 0 11.22 19.82L14.73 4.62A1 1 0 0 0 12.78 4.18Z"/><path class="f" d="M18.78 4.18L15.27 19.38A1 1 0 0 0 17.22 19.82L20.73 4.62A1 1 0 0 0 18.78 4.18Z"/><path class="f" d="M2.62 15.4a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z"/><path class="f" d="M10.28 8.2a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z"/><path class="f" d="M15.08 13.4a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z"/></svg></g>
+  <text x="82" y="414" font-size="19" font-weight="650" fill="#eef1f6">Le son en main</text>
+  <text x="24" y="468" font-size="15.5" fill="#8e95a3">Égaliseur 10 bandes, basses, fondu</text><text x="24" y="492" font-size="15.5" fill="#8e95a3">enchaîné et limiteur propre.</text>
+</g>
+<g class="card" style="animation-delay:0.47s">
+  <rect x="433.17" y="364.5" width="413.67" height="163" rx="18" fill="url(#card)" stroke="#fff" stroke-opacity=".075"/>
+  <rect x="456.67" y="386" width="44" height="44" rx="13" fill="#2f6bff" fill-opacity=".14" stroke="#8fb3ff" stroke-opacity=".18"/>
+  <g class="ic" style="animation-delay:2.45s"><svg class="ico" x="466.67" y="396" width="24" height="24" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></g>
+  <text x="514.67" y="414" font-size="19" font-weight="650" fill="#eef1f6">Scène plein écran</text>
+  <text x="456.67" y="468" font-size="15.5" fill="#8e95a3">Pochette en 3D, couleurs de l’album,</text><text x="456.67" y="492" font-size="15.5" fill="#8e95a3">pluie, aura, particules, barres.</text>
+</g>
+<g class="card" style="animation-delay:0.53s">
+  <rect x="865.83" y="364.5" width="413.67" height="163" rx="18" fill="url(#card)" stroke="#fff" stroke-opacity=".075"/>
+  <rect x="889.33" y="386" width="44" height="44" rx="13" fill="#2f6bff" fill-opacity=".14" stroke="#8fb3ff" stroke-opacity=".18"/>
+  <g class="ic" style="animation-delay:2.8s"><svg class="ico" x="899.33" y="396" width="24" height="24" viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 1 0 0 17c1.2 0 1.8-.8 1.8-1.7 0-1.3-1.3-1.6-1.3-2.8 0-1 .8-1.6 1.8-1.6h2.2a4 4 0 0 0 4-4c0-3.8-3.8-6.9-8.5-6.9ZM7.5 11.5h.01M10 7.5h.01M14.5 7.5h.01"/></svg></g>
+  <text x="947.33" y="414" font-size="19" font-weight="650" fill="#eef1f6">Quatre thèmes</text>
+  <text x="889.33" y="468" font-size="15.5" fill="#8e95a3">Béton, Nuit, Brume, Papier</text><text x="889.33" y="492" font-size="15.5" fill="#8e95a3">et ton propre fond d’écran.</text>
+</g>
+<g class="card" style="animation-delay:0.59s">
+  <rect x="0.5" y="546.5" width="413.67" height="163" rx="18" fill="url(#card)" stroke="#fff" stroke-opacity=".075"/>
+  <rect x="24" y="568" width="44" height="44" rx="13" fill="#2f6bff" fill-opacity=".14" stroke="#8fb3ff" stroke-opacity=".18"/>
+  <g class="ic" style="animation-delay:3.15s"><svg class="ico" x="34" y="578" width="24" height="24" viewBox="0 0 24 24"><path class="f" fill-rule="evenodd" d="M5.5 3.8h13A2.5 2.5 0 0 1 21 6.3v8.2a2.5 2.5 0 0 1-2.5 2.5h-7.3l-4.3 3.5c-.65.53-1.4.07-1.4-.77V17A2.5 2.5 0 0 1 3 14.5V6.3a2.5 2.5 0 0 1 2.5-2.5zM9.36 7.85L8.3 12.45A1.1 1.1 0 0 0 10.44 12.95L11.5 8.35A1.1 1.1 0 0 0 9.36 7.85ZM13.56 7.85L12.5 12.45A1.1 1.1 0 0 0 14.64 12.95L15.7 8.35A1.1 1.1 0 0 0 13.56 7.85Z"/></svg></g>
+  <text x="82" y="596" font-size="19" font-weight="650" fill="#eef1f6">Présence Discord</text>
+  <text x="24" y="650" font-size="15.5" fill="#8e95a3">Tes amis voient ce que tu écoutes,</text><text x="24" y="674" font-size="15.5" fill="#8e95a3">sur le Discord de ton choix.</text>
+</g>
+<g class="card" style="animation-delay:0.65s">
+  <rect x="433.17" y="546.5" width="413.67" height="163" rx="18" fill="url(#card)" stroke="#fff" stroke-opacity=".075"/>
+  <rect x="456.67" y="568" width="44" height="44" rx="13" fill="#2f6bff" fill-opacity=".14" stroke="#8fb3ff" stroke-opacity=".18"/>
+  <g class="ic" style="animation-delay:3.5s"><svg class="ico" x="466.67" y="578" width="24" height="24" viewBox="0 0 24 24"><path d="M19.5 11a7.5 7.5 0 0 0-13.6-4.3L4.5 8.5M4.5 4v4.5H9M4.5 13a7.5 7.5 0 0 0 13.6 4.3l1.4-1.8M19.5 20v-4.5H15"/></svg></g>
+  <text x="514.67" y="596" font-size="19" font-weight="650" fill="#eef1f6">Mises à jour auto</text>
+  <text x="456.67" y="650" font-size="15.5" fill="#8e95a3">Installé une fois, Rain se tient</text><text x="456.67" y="674" font-size="15.5" fill="#8e95a3">à jour tout seul.</text>
+</g>
+<g class="card" style="animation-delay:0.71s">
+  <rect x="865.83" y="546.5" width="413.67" height="163" rx="18" fill="url(#card)" stroke="#fff" stroke-opacity=".075"/>
+  <rect x="889.33" y="568" width="44" height="44" rx="13" fill="#2f6bff" fill-opacity=".14" stroke="#8fb3ff" stroke-opacity=".18"/>
+  <g class="ic" style="animation-delay:3.85s"><svg class="ico" x="899.33" y="578" width="24" height="24" viewBox="0 0 24 24"><path d="M3.4 12a8.6 8.6 0 1 0 17.2 0a8.6 8.6 0 1 0 -17.2 0Z"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.6 5.4 3.6 8.5s-1.1 5.9-3.6 8.5c-2.5-2.6-3.6-5.4-3.6-8.5S9.5 6.1 12 3.5z"/></svg></g>
+  <text x="947.33" y="596" font-size="19" font-weight="650" fill="#eef1f6">Trois langues</text>
+  <text x="889.33" y="650" font-size="15.5" fill="#8e95a3">Français, anglais et russe,</text><text x="889.33" y="674" font-size="15.5" fill="#8e95a3">choisi au premier lancement.</text>
+</g>
+<g clip-path="url(#cards)"><rect x="0" y="0" width="360" height="710" fill="url(#sw)" class="sweep"/></g>
 </svg>
